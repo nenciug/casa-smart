@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
-Sitemap: https://nenciug.github.io/case-smart/sitemap.xml
+Disallow: /casa-smart/previzualizare.html
 
+Sitemap: https://nenciug.github.io/casa-smart/sitemap.xml
